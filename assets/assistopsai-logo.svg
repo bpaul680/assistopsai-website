@@ -1,0 +1,12 @@
+<svg width="220" height="56" viewBox="0 0 220 56" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">AssistOpsAI logo</title>
+  <desc id="desc">AssistOpsAI wordmark with connected agent nodes</desc>
+  <rect width="56" height="56" rx="12" fill="#111827"/>
+  <path d="M18 36L28 14L38 36" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 28H34" stroke="#0f9f9a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="15" cy="41" r="4" fill="#2457d6"/>
+  <circle cx="28" cy="44" r="4" fill="#0f9f9a"/>
+  <circle cx="41" cy="41" r="4" fill="#f0a22e"/>
+  <path d="M19 41H24M32 44L37 42" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <text x="70" y="36" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800">AssistOps<tspan fill="#0f9f9a">AI</tspan></text>
+</svg>
